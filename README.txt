@@ -1,6 +1,10 @@
 SISTEMA BIBLIOTECARIO UTNG - FLASK + SQL SERVER
 ===============================================
-
+INTEGRANTES:
+-Arlette Christialy Campos Navarrete 
+-Gael Alejandro Aguilar Ortiz 
+-Ivon Monserrat Martinez Perales 
+-------------------
 PASOS PARA CORRERLA
 -------------------
 1. En SQL Server Management Studio abre Biblioteca_UTNG_.sql y ejecútalo completo (F5).
